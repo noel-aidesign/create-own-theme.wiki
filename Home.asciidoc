@@ -171,7 +171,7 @@ Bagi anda yang mengerti dan blogger profesional pastinya tidak akan menghapus li
 Blogger Template Style
 Name       : Aikatsu Template
 Date       : 01/07/2018
-Updated by : Muhammad Ridhwan
+Updated by : Athallah PS
 Website    : http://seiratemplate-ps.blogspot.com/ atau http://theme.athallahps.com
 
 /* tata letak fixed */
@@ -321,7 +321,7 @@ Bagi anda yang mengerti dan blogger profesional pastinya tidak akan menghapus li
 Blogger Template Style
 Name       : Aikatsu AMP Template
 Date       : 01/07/2018
-Updated by : Muhammad Ridhwan
+Updated by : Athallah PS
 Website    : http://seiratemplate-ps.blogspot.com/ atau http://theme.athallahps.com
 
 /* tata letak fixed */
