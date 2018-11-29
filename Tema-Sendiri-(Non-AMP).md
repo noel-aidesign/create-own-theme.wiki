@@ -308,7 +308,7 @@ body{background:#eaeaea;margin:0;padding:0;font-family: calibri;color:#2c3e50;}
 <!DOCTYPE html>
 <html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
 <head>
-  <include expiration='7d' path='*.css'/>
+<include expiration='7d' path='*.css'/>
 <include expiration='7d' path='*.js'/>
 <include expiration='3d' path='*.jpeg'/>
 <include expiration='3d' path='*.jpg'/>
