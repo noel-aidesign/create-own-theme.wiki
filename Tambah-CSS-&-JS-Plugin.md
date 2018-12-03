@@ -104,7 +104,7 @@
 ## Google Material Icons
 
 ```ruby
-<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+<link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons"/>
 ```
 
 # Ganti Style HTML5
@@ -132,4 +132,10 @@ a img{border-width:0;}
 img{max-width:100%;vertical-align:middle;border:0;height:auto;}
 .quickedit{display:none;}
 .clear{clear:both;}
+```
+
+### Jangan Lupa Tambah Link Text Decoration Tidak Ada
+
+```ruby
+a:link,a:visited{color:#1BC7A5;text-decoration:none;margin-left:0px;margin-right:0px;}
 ```
