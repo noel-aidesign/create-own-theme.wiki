@@ -128,14 +128,9 @@ body{background:#eaeaea;margin:0;padding:0;font-family: calibri;color:#2c3e50;}
 ```ruby
 /* HTML5 */
 #navbar-iframe{height:0;visibility:hidden;display:none;}
+a:link,a:visited{text-decoration:none;margin-left:0px;margin-right:0px;}
 a img{border-width:0;}
 img{max-width:100%;vertical-align:middle;border:0;height:auto;}
 .quickedit{display:none;}
 .clear{clear:both;}
-```
-
-### Jangan Lupa Tambah Link Text Decoration Tidak Ada
-
-```ruby
-a:link,a:visited{color:#1BC7A5;text-decoration:none;margin-left:0px;margin-right:0px;}
 ```
